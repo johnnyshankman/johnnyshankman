@@ -6,6 +6,7 @@ I also make music and art as [White Lights](https://whitelights.rip) when I can.
 
 Currently @ Stripe
 Previously @ Manifold, Vice, Refinery29
+
 ---
 
 [LinkedIn](https://linkedin.com/in/johnnyshankman) · [X](https://x.com/iamwhitelights) · [Link Tree](https://www.whitelights.rip/lnk/)
