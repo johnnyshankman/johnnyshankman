@@ -1,10 +1,15 @@
 # Heyo I'm Johnny 🤘🏼
 
-Full stack engineer, designer, and creative technologist with 12+ years architecting and shipping high-scale web systems. I also make music and art as [White Lights](https://whitelights.rip) when I can.
+Full stack engineer, designer, and creative technologist with 12+ years architecting and shipping high-scale web systems. 
 
-Currently @ [Stripe (Privy)](https://privy.io)
+I release art and music under my pseudonym [White Lights](https://whitelights.rip) whenever I can.
 
-Previously @ [Manifold](https://manifold.xyz), [Vice](https://vice.com), [Refinery29](https://refinery29.com)
+Currently working at [Stripe (Privy)](https://privy.io)
+
+Previously 
+* [Manifold](https://manifold.xyz) 
+* [Vice](https://vice.com) 
+* [Refinery29](https://refinery29.com)
 
 ---
 
