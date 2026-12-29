@@ -4,9 +4,9 @@ Full stack engineer and creative technologist with 12+ years architecting and sh
 
 I also make music and art as [White Lights](https://whitelights.rip) when I can.
 
-Currently @ Stripe / Privy
+Currently @ [Stripe / Privy](https://privy.io)
 
-Previously @ Manifold, Vice, Refinery29
+Previously @ [Manifold[(https://manifold.xyz), [Vice](https://vice.com), [Refinery29](https://refinery29.com)
 
 ---
 
