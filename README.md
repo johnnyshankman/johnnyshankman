@@ -6,7 +6,7 @@ I also make music and art as [White Lights](https://whitelights.rip) when I can.
 
 Currently @ [Stripe / Privy](https://privy.io)
 
-Previously @ [Manifold[(https://manifold.xyz), [Vice](https://vice.com), [Refinery29](https://refinery29.com)
+Previously @ [Manifold](https://manifold.xyz), [Vice](https://vice.com), [Refinery29](https://refinery29.com)
 
 ---
 
