@@ -1,8 +1,6 @@
 # Heyo I'm Johnny 🤘🏼
 
-Full stack engineer, designer, and creative technologist with 12+ years architecting and shipping high-scale web systems.
-
-I also make music and art as [White Lights](https://whitelights.rip) when I can.
+Full stack engineer, designer, and creative technologist with 12+ years architecting and shipping high-scale web systems. I also make music and art as [White Lights](https://whitelights.rip) when I can.
 
 Currently @ [Stripe (Privy)](https://privy.io)
 
